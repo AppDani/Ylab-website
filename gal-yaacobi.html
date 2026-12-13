@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>img{max-width:100%}[hidden]{display:none!important}body{margin:0}</style>
-<title>Publications · Ylab</title>
+<title>Gal Yaacobi · Ylab</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -226,6 +226,22 @@ a:hover { color: var(--primary); }
 .notice { border-color: var(--accent-fill); background: var(--amber-soft); }
 th { border-bottom-color: var(--fg); }
 .demo-bar { background: var(--primary); color: var(--on-primary); }
+.section-collapse { border-top: 1px solid var(--line); }
+.section-collapse > summary { list-style: none; cursor: pointer; padding-block: 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.section-collapse > summary::-webkit-details-marker { display: none; }
+.section-collapse > summary::after { content: "−"; font-family: var(--mono); font-size: 20px; color: var(--muted); line-height: 1; flex-shrink: 0; }
+.section-collapse:not([open]) > summary::after { content: "+"; }
+.section-collapse[open] > summary { margin-bottom: 28px; }
+.section-collapse > summary:hover .h-md { color: var(--primary); }
+.section-collapse > summary:hover::after { color: var(--primary); }
+.person-photo { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: top; }
+/* PI photo beside the text; stacked (photo first) on phones */
+.feature.profile { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; }
+@media (max-width: 760px) { .feature.profile { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
+.accordion { border-bottom: 1px solid var(--line); }
+.accordion > .section-collapse > summary { min-height: 76px; }
+.accordion > .section-collapse[open] { padding-bottom: 32px; }
+#publications { scroll-margin-top: 90px; }
 </style>
 </head>
 <body>
@@ -238,9 +254,9 @@ th { border-bottom-color: var(--fg); }
     <button class="btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="research.html" data-link="">Research</a>
+      <a href="gal-yaacobi.html" data-link="" aria-current="page">PI</a>
       <a href="people.html" data-link="">People</a>
-      <a href="publications.html" data-link="" aria-current="page">Publications</a>
-      <a href="activity.html" data-link="">Activity</a>
+      <a href="presentations.html" data-link="">Communication</a>
       <a href="news.html" data-link="">News</a>
       <a href="join.html" data-link="" class="btn solid">Join the lab</a>
     </nav>
@@ -255,25 +271,49 @@ th { border-bottom-color: var(--fg); }
 <!-- RESEARCH -->
 
 
-<!-- PEOPLE -->
-
-
-<!-- PUBLICATIONS -->
-<section class="view" data-view="publications">
-  <div class="band tight"><div class="wrap stack" style="gap: 16px">
-    <h1 class="h-lg">Publications</h1>
-    <p class="muted" style="font-size: 18px">Peer-reviewed articles by year. Lab members' names are in bold. The full record is on <a href="https://scholar.google.com/citations?user=cyA7jmQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
+<!-- PI -->
+<section class="view" data-view="pi">
+  <div class="band"><div class="wrap feature profile">
+    <img src="images/Gal%20yaacobi.png" alt="Dr. Gal Yaacobi" style="width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: top;">
+    <div class="stack" style="gap: 16px">
+      <p class="eyebrow">Principal Investigator</p>
+      <h1 class="h-lg" style="font-size: clamp(34px, 4vw, 48px)">Gal Yaacobi</h1>
+      <p class="muted small">Senior Research Scientist · Institute of Plant Protection, ARO Volcani Institute, Rishon LeZion</p>
+      <p style="font-size: 18px; max-width: 36em">Dr. Gal Yaacobi is a Senior Research Scientist at the Agricultural Research Organization (ARO), Volcani Institute, specializing in insect ecology and biological control. Gal's research brings together population ecology, modeling and spatial data to develop sustainable pest management for open fields and orchards.</p>
+      <p style="max-width: 65ch">Before joining ARO in 2023, Gal spent 14 years as Research and Development Manager at BioBee/BioFly, working on the Sterile Insect Technique (SIT), biopesticides and biostimulants, and taught innovation and entrepreneurship in ag-tech at Sapir Academic College. Gal holds a PhD and an MSc in ecology from Ben-Gurion University and a BSc in life science and geography from Bar-Ilan University.</p>
+      <div class="links"><a href="gal-yaacobi.html">CV (PDF)</a><a href="https://scholar.google.com/citations?hl=en&user=cyA7jmQAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="gal-yaacobi.html">ORCID</a><a href="mailto:gal.email@example.com">Email</a></div>
+    </div>
   </div></div>
-  <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: space-between; margin-bottom: 40px">
+  <div class="band tight" style="padding-top: 0" id="pi-cv"><div class="wrap">
+  <div class="accordion">
+  <details class="section-collapse">
+    <summary><h3 style="font-size: 20px; font-weight: 600; letter-spacing: -0.01em; margin: 0">Education and career</h3></summary>
+    <div><div class="list-row" style="grid-template-columns: 120px minmax(0, 1fr)"><span class="muted" style="font-family: var(--mono); font-size: 14px">2023–now</span><span>Senior Research Scientist (Rank B), Institute of Plant Protection, Agricultural Research Organization (ARO), Volcani Institute, Rishon LeZion</span></div><div class="list-row" style="grid-template-columns: 120px minmax(0, 1fr)"><span class="muted" style="font-family: var(--mono); font-size: 14px">2022–2024</span><span>Lecturer, Sapir Academic College: innovation and entrepreneurship in ag-tech</span></div><div class="list-row" style="grid-template-columns: 120px minmax(0, 1fr)"><span class="muted" style="font-family: var(--mono); font-size: 14px">2008–2022</span><span>Research and Development Manager, BioBee/BioFly Sde Eliyahu Ltd.: SIT, biopesticides and biostimulants</span></div><div class="list-row" style="grid-template-columns: 120px minmax(0, 1fr)"><span class="muted" style="font-family: var(--mono); font-size: 14px">2010</span><span>PhD in Life Sciences (Ecology), Ben-Gurion University. Thesis: the effect of temporal and spatial variability on genetic structure and diversity of beetle populations along geographical gradients</span></div><div class="list-row" style="grid-template-columns: 120px minmax(0, 1fr)"><span class="muted" style="font-family: var(--mono); font-size: 14px">2005</span><span>MSc in Life Sciences (Ecology), Ben-Gurion University. Thesis: the effect of patchiness and heterogenic landscape on species diversity</span></div><div class="list-row" style="grid-template-columns: 120px minmax(0, 1fr)"><span class="muted" style="font-family: var(--mono); font-size: 14px">2001</span><span>BSc in Life Science and Geography (Excellence Program), Bar-Ilan University</span></div></div>
+  </details>
+  <details class="section-collapse">
+    <summary><h3 style="font-size: 20px; font-weight: 600; letter-spacing: -0.01em; margin: 0">Research experience</h3></summary>
+    <p style="max-width: 65ch; margin-bottom: 32px">Gal has more than 15 years of experience in applied entomology, focusing on population ecology, the Sterile Insect Technique (SIT) and applications of microbial control agents. The work combines mechanistic modeling with spatial analysis to optimize how natural enemies are deployed across diverse agricultural environments.</p>
+    <div class="grid three"><article class="stack" style="padding-top: 16px; border-top: 2px solid var(--fg)"><h3 class="h-sm">MicroSIT model</h3><p class="muted">Adapted the Sterile Insect Technique to varied spatial scales and commercial settings, with a GIS-based decision support system that combines monitoring of Mediterranean fruit fly (<em>Ceratitis capitata</em>) populations, climate and agrotechnical practice to update sterile fly release densities every week. It cut chemical pesticide use by 80–100% in Israeli citrus orchards and has been adopted internationally by the FAO and IAEA.</p></article><article class="stack" style="padding-top: 16px; border-top: 2px solid var(--fg)"><h3 class="h-sm">Biological control agents</h3><p class="muted">Led the development of entomopathogenic biocontrol agents through dozens of industry-scale field trials, resulting in the commercial registration of seven biological substances.</p></article><article class="stack" style="padding-top: 16px; border-top: 2px solid var(--fg)"><h3 class="h-sm">Red palm weevil</h3><p class="muted">Developed a novel application of entomopathogenic nematodes against the red palm weevil (<em>Rhynchophorus ferrugineus</em>), substantially reducing infestations.</p></article></div>
+    <p style="max-width: 65ch; margin-top: 32px">In the lab, experimental field work, computational modeling and molecular tools come together to study population ecology at different spatial scales. Gal supervises MSc and PhD students working on insect movement, pest dynamics and biological control.</p>
+  </details>
+  <details class="section-collapse" id="publications">
+    <summary><h2 style="font-size: 20px; font-weight: 600; letter-spacing: -0.01em; margin: 0">Publications</h2></summary>
+    <p class="muted" style="margin-bottom: 28px">Peer-reviewed articles by year. Lab members' names are in bold. The full record is on <a href="https://scholar.google.com/citations?user=cyA7jmQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
+  <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: space-between; margin-bottom: 40px">
     <div class="field" style="flex: 0 1 380px">
       <label for="pub-search">Search titles, authors and journals</label>
       <input id="pub-search" type="search" placeholder="Try “pollinator” or “2025”">
     </div>
     <div class="chips" id="year-jump" aria-label="Jump to year"><button class="chip" data-year="2026">2026</button><button class="chip" data-year="2025">2025</button><button class="chip" data-year="2024">2024</button></div>
   </div>
-  <div class="wrap" id="pub-list" aria-live="polite" style="padding-block: 40px"><p class="muted">Loading publications…</p></div>
-  <div class="wrap" style="padding-bottom: 72px"><p class="muted" id="pub-empty" hidden="">No papers match that search. Try a shorter word.</p></div>
+  <div id="pub-list" aria-live="polite" style="padding-block: 40px"><p class="muted">Loading publications…</p></div>
+  <div style="padding-bottom: 72px"><p class="muted" id="pub-empty" hidden="">No papers match that search. Try a shorter word.</p></div>
+  </details>
+  </div></div>
 </section>
+
+<!-- PUBLICATIONS -->
+
 
 <!-- ACTIVITY -->
 
@@ -294,8 +334,8 @@ th { border-bottom-color: var(--fg); }
       <span>[Street address, city, Israel]</span>
     </div>
     <div class="stack" style="gap: 4px">
-      <a href="join.html" data-link="">Contact the lab</a>
-      <a href="publications.html" data-link="">Publications</a>
+      <a href="mailto:gal.email@example.com">Contact the lab</a>
+      <a href="gal-yaacobi.html#publications" data-link="">Publications</a>
       <span>[Lab email] · [Social link]</span>
     </div>
   </div>
@@ -394,16 +434,51 @@ $('#research-topics').innerHTML = '<h2 class="h-md">Research topics</h2>' + time
 $('#projects').innerHTML = times(3, () => `<tr><td>[Project name]</td><td>[Funder]</td><td>[Partner institutions]</td><td>[Start to end]</td></tr>`).join('');
 
 /* People */
-const groups = [['Postdoctoral researchers', 'Postdoctoral researcher', 2], ['PhD students', 'PhD student', 3], ['MSc students', 'MSc student', 4], ['Lab staff', 'Lab manager or research assistant', 2]];
-$('#people-groups').innerHTML = groups.map(([t, role, n]) => `<div class="band tight" style="padding-top: 0"><div class="wrap">
+const groups = [['PhD students'], ['Postdoctoral researchers']];
+$('#people-groups').innerHTML = `<div class="band tight" style="padding-top: 0"><div class="wrap">
+  <h2 class="h-md" style="padding-top: 24px; border-top: 1px solid var(--line); margin-bottom: 28px">MSc students</h2>
+  <div class="grid"><article class="stack person">
+  <img src="images/itay%20img.jpg" alt="Itay Rotem" class="person-photo">
+  <h3 class="h-sm">Itay Rotem</h3>
+  <p class="muted small">MSc student</p>
+  <p class="small">Examining the Activity Patterns of the Peach Fruit Fly in Orchards Around the Sea of Galilee: Interaction with the Mediterranean Fruit Fly and Optimization of Control Strategy</p>
+  <div class="links"><a href="join.html" data-link="">Email</a></div>
+  </article><article class="stack person">
+  <img src="images/Lotem%20Ben%20Yaakov.jpg" alt="Lotem Ben Yaakov" class="person-photo">
+  <h3 class="h-sm">Lotem Ben Yaakov</h3>
+  <p class="muted small">MBA research student</p>
+  <p class="small">Biological control of the false codling moth (<em>Thaumatotibia leucotreta</em>): identifying flowering service plants that attract and sustain the parasitoid wasp <em>Trichogrammatoidea cryptophlebiae</em> in avocado orchards.</p>
+  <div class="links"><a href="join.html" data-link="">Email</a></div>
+  </article></div></div></div>` + groups.map(([t]) => `<div class="band tight" style="padding-top: 0"><div class="wrap">
   <h2 class="h-md" style="padding-top: 24px; border-top: 1px solid var(--line); margin-bottom: 28px">${t}</h2>
-  <div class="grid">${times(n, () => `<article class="stack person"><div class="ph r11 noscale">[Square headshot]</div>
-  <h3 class="h-sm">[Name]</h3><p class="muted small">${role}</p><p class="small">[Project in one line]</p>
-  <div class="links"><a href="#join" data-link>Email</a><a href="#people">Scholar</a></div></article>`).join('')}</div></div></div>`).join('');
-$('#alumni').innerHTML = ['PhD', 'MSc', 'Postdoc', 'MSc', 'PhD', 'MSc'].map(d => `<article class="alum">
-  <div class="ph round">[Photo]</div><div class="stack" style="gap: 3px"><h3 class="h-sm" style="font-size: 17px">[Name]</h3>
-  <p class="muted small">${d} · [Years in the lab]</p><p class="small">[Thesis or project topic]</p>
-  <p class="small" style="margin-top: 6px"><span class="muted">Now:</span> [Position, institution or company]</p></div></article>`).join('');
+  </div></div>`).join('') + `<div class="band tight" style="padding-top: 0"><div class="wrap">
+  <h2 class="h-md" style="padding-top: 24px; border-top: 1px solid var(--line); margin-bottom: 28px">Lab staff</h2>
+  <div class="grid"><article class="stack person">
+  <img src="images/yonatan.jpeg" alt="Yonatan Schwartz" class="person-photo">
+  <h3 class="h-sm">Yonatan Schwartz</h3>
+  <p class="muted small">Research student</p>
+  <p class="small">MSc candidate, Dept. of Environmental Quality and Natural Resources in Agriculture, Hebrew University of Jerusalem. Developing a mechanistic model that predicts red palm weevil infestation in palm orchards based on ambient temperature.</p>
+  <div class="links"><a href="join.html" data-link="">Email</a></div>
+  </article><article class="stack person">
+  <img src="images/eyal%20halon.jpg" alt="Eyal Halon" class="person-photo">
+  <h3 class="h-sm">Eyal Halon</h3>
+  <p class="muted small">Lab staff</p>
+  <p class="small">Currently focused on pest detection using CRISPR-Cas12 technology in the laboratory.</p>
+  <div class="links"><a href="join.html" data-link="">Email</a></div>
+  </article><article class="stack person">
+  <img src="images/tamir.JPG" alt="Tamir Partosh" class="person-photo">
+  <h3 class="h-sm">Tamir Partosh</h3>
+  <p class="muted small">Research Associate</p>
+  <p class="small">Developing and applying molecular biology methods to identify agriculturally important insects from DNA traces in the environment and produce.</p>
+  <div class="links"><a href="join.html" data-link="">Email</a></div>
+  </article></div></div></div>`;
+$('#alumni').innerHTML = `<article class="stack person">
+  <div class="ph r11 noscale" style="font-size: 10px; line-height: 1.4">Photo<br>coming</div>
+  <h3 class="h-sm">Ola Jassar</h3>
+  <p class="muted small">Postdoc · 2025–2026</p>
+  <p class="small">Studied the population genetics of the pistachio processionary moth, <em>Thaumetopoea solitaria</em>, across Israel, investigating how genetic diversity relates to geographic, environmental, and ecological factors, including distance between sites, habitat, and host tree.</p>
+  <p class="small"><span class="muted">Now:</span> Postdoctoral researcher, USA</p>
+</article>`;
 
 /* Activity */
 $('#talk-list').innerHTML = times(4, () => `<div class="list-row"><span class="muted">[Month, year]</span>
@@ -454,4 +529,8 @@ $('#menu-btn').addEventListener('click', () => { const o = $('#nav').classList.t
 </script>
 
 
+<script>
+/* the list loads after the page, so scroll to #publications once it is there */
+if (location.hash === '#publications') window.addEventListener('load', () => document.getElementById('publications').scrollIntoView());
+</script>
 </body></html>
