@@ -218,9 +218,10 @@ a:hover { color: var(--primary); }
 .notice { border-color: var(--accent-fill); background: var(--amber-soft); }
 th { border-bottom-color: var(--fg); }
 .demo-bar { background: var(--primary); color: var(--on-primary); }
-.pillars { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; font-size: clamp(18px, 3vw, 30px); }
+.band.pillars-band { padding-block: clamp(28px, 4vw, 36px); }
+.pillars { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; font-family: var(--display); font-weight: 700; font-size: clamp(18px, 5vw, 34px); line-height: 1.15; letter-spacing: -0.01em; }
 .pillars li { display: flex; align-items: center; }
-.pillars li + li::before { content: ""; width: 0.6em; height: 0.6em; border-radius: 50%; background: currentColor; margin: 0 clamp(14px, 6vw, 76px); }
+.pillars li + li::before { content: ""; flex: none; width: 0.34em; height: 0.34em; border-radius: 50%; background: var(--accent-fill); margin: 0 clamp(10px, 2vw, 28px); }
 </style>
 </head>
 <body>
@@ -271,7 +272,7 @@ th { border-bottom-color: var(--fg); }
       <p class="lede" style="color: var(--plate-fg)">[One line inviting MSc, PhD and postdoctoral researchers who want to study insects.]</p>
     </div>
   </div>
-  <div class="band"><div class="wrap">
+  <div class="band pillars-band"><div class="wrap">
     <ul class="pillars"><li>Insects</li><li>Research</li><li>People</li></ul>
   </div></div>
   <div class="band alt"><div class="wrap">
@@ -283,7 +284,7 @@ th { border-bottom-color: var(--fg); }
   <a href="join.html" data-scroll="apply" style="margin-top: 8px; font-weight: 500">How to apply</a></article><article class="stack" style="background: var(--bg); border: 1px solid var(--line); padding: 28px">
   <p class="eyebrow">Postdoc</p><h3 class="h-sm">[Project topic]</h3><p class="muted small">[Funding] · [Start date] · [Requirements in one line]</p>
   <a href="join.html" data-scroll="apply" style="margin-top: 8px; font-weight: 500">How to apply</a></article></div>
-    <p class="muted" style="margin-top: 24px">No matching position? Strong candidates are always welcome to write.</p>
+    <p class="muted" style="margin-top: 24px">No matching position? You are always welcome to write.</p>
   </div></div>
   <div class="band" id="apply"><div class="wrap">
     <h2 class="h-md" style="margin-bottom: 32px">How to apply</h2>
