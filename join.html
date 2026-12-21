@@ -218,6 +218,9 @@ a:hover { color: var(--primary); }
 .notice { border-color: var(--accent-fill); background: var(--amber-soft); }
 th { border-bottom-color: var(--fg); }
 .demo-bar { background: var(--primary); color: var(--on-primary); }
+.pillars { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; font-size: clamp(18px, 3vw, 30px); }
+.pillars li { display: flex; align-items: center; }
+.pillars li + li::before { content: ""; width: 0.6em; height: 0.6em; border-radius: 50%; background: currentColor; margin: 0 clamp(14px, 6vw, 76px); }
 </style>
 </head>
 <body>
@@ -269,12 +272,7 @@ th { border-bottom-color: var(--fg); }
     </div>
   </div>
   <div class="band"><div class="wrap">
-    <h2 class="h-md" style="margin-bottom: 32px">Why Ylab</h2>
-    <div class="grid three">
-      <div class="stack" style="padding-top: 16px; border-top: 2px solid var(--fg)"><h3 class="h-sm">[Reason 1, e.g. field and lab work]</h3><p class="muted">[Two sentences from Gal.]</p></div>
-      <div class="stack" style="padding-top: 16px; border-top: 2px solid var(--fg)"><h3 class="h-sm">[Reason 2, e.g. mentoring style]</h3><p class="muted">[Two sentences from Gal.]</p></div>
-      <div class="stack" style="padding-top: 16px; border-top: 2px solid var(--fg)"><h3 class="h-sm">[Reason 3, e.g. applied impact]</h3><p class="muted">[Two sentences from Gal.]</p></div>
-    </div>
+    <ul class="pillars"><li>Insects</li><li>Research</li><li>People</li></ul>
   </div></div>
   <div class="band alt"><div class="wrap">
     <h2 class="h-md" style="margin-bottom: 32px">Open positions</h2>
